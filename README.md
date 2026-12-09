@@ -61,8 +61,7 @@ I also have industry R&D experience with embedded C firmware, PIC microcontrolle
 **Research & Development — Embedded Systems**  
 Experience writing and debugging embedded C firmware, working with PIC microcontrollers and serial interfaces, and validating hardware with test equipment.
 
-## Engineering Portfolio
-[Website](https://victorgranado.com/)
+## [Engineering Portfolio](https://victorgranado.com/)
 ---
 
 See my [repositories](https://github.com/VictorGranado?tab=repositories) for available source code, documentation, and project details.
