@@ -10,6 +10,8 @@ I also have industry R&D experience with embedded C firmware, PIC microcontrolle
 
 ## Projects
 
+## [Engineering Portfolio](https://victorgranado.com/)
+
 ### Embedded Systems & Instrumentation
 
 - **[GeoTracker v1.0](https://github.com/VictorGranado/GeoTracker-v1.0)** — ESP32-based handheld GPS and field-data instrument with navigation, compass integration, and data logging.
@@ -61,7 +63,6 @@ I also have industry R&D experience with embedded C firmware, PIC microcontrolle
 **Research & Development — Embedded Systems**  
 Experience writing and debugging embedded C firmware, working with PIC microcontrollers and serial interfaces, and validating hardware with test equipment.
 
-## [Engineering Portfolio](https://victorgranado.com/)
 ---
 
 See my [repositories](https://github.com/VictorGranado?tab=repositories) for available source code, documentation, and project details.
